@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Courses | IT Department</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+    <div class="header-container">
+        <div class="logo-container">
+            <img src="img/images.jpeg" alt="siesLogo">
+            <h1>SIES(Nerul) College of Arts, <br>Science and Commerce (Autonomous)</h1>
+            <!-- <span>R I S E  W I T H  E D U C A T I O N </span> -->
+        </div>
+        
+        <button class="hamburger-menu" id="hamburgerBtn" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </button>
+        
+        <nav id="mainNav">
+            <a href="index.html"><i class="fas fa-home"></i> Home</a>
+            <a href="about.html"><i class="fas fa-info-circle"></i> About</a>
+            <a href="faculty.html"><i class="fas fa-chalkboard-teacher"></i> Faculty</a>
+            <a href="courses.html" class="active"><i class="fas fa-book-open"></i> Courses</a>
+            <a href="contact.html"><i class="fas fa-envelope"></i> Contact</a>
+        </nav>
+    </div>
+</header>
+<section class="page-banner">
+    <h2>Academic Programs</h2>
+    <p>SIES Nerul - Affiliated to University of Mumbai</p>
+</section>
+
+<section class="content">
+    <div class="courses-container">
+        <div class="course-card">
+            <div class="course-icon">
+                <i class="fas fa-laptop-code"></i>
+            </div>
+            <div class="course-details">
+                <h3>B.Sc. Information Technology</h3>
+                <p class="duration"><i class="far fa-calendar-alt"></i> 3 Years (6 Semesters)</p>
+                <p class="description">Comprehensive undergraduate program covering programming languages (C++, Java, Python), database management, networking, web development, and software engineering. Includes industrial visits and project work.</p>
+                <div class="course-features">
+                    <span><i class="fas fa-check"></i> 120 Seats</span>
+                    <span><i class="fas fa-check"></i> Merit-based</span>
+                    <span><i class="fas fa-check"></i> Industry Project</span>
+                    <span><i class="fas fa-check"></i> Internship</span>
+                </div>
+                <p class="eligibility"><strong>Eligibility:</strong> HSC (Science) with Mathematics or Equivalent</p>
+            </div>
+        </div>
+
+        <div class="course-card">
+            <div class="course-icon">
+                <i class="fas fa-code"></i>
+            </div>
+            <div class="course-details">
+                <h3>Bachelor of Computer Applications (BCA)</h3>
+                <p class="duration"><i class="far fa-calendar-alt"></i> 3 Years (6 Semesters)</p>
+                <p class="description">Industry-oriented program focusing on computer applications, software development, database management, and web technologies. Prepares students for careers in software industry.</p>
+                <div class="course-features">
+                    <span><i class="fas fa-check"></i> 60 Seats</span>
+                    <span><i class="fas fa-check"></i> Practical Training</span>
+                    <span><i class="fas fa-check"></i> Mini Projects</span>
+                    <span><i class="fas fa-check"></i> Industrial Visit</span>
+                </div>
+                <p class="eligibility"><strong>Eligibility:</strong> HSC (Any Stream) with Mathematics/Statistics</p>
+            </div>
+        </div>
+
+        <div class="course-card">
+            <div class="course-icon">
+                <i class="fas fa-graduation-cap"></i>
+            </div>
+            <div class="course-details">
+                <h3>M.Sc. Information Technology</h3>
+                <p class="duration"><i class="far fa-calendar-alt"></i> 2 Years (4 Semesters)</p>
+                <p class="description">Postgraduate program with advanced topics including Big Data Analytics, Cloud Computing, Artificial Intelligence, Advanced Java, and Research Methodology. Includes dissertation work.</p>
+                <div class="course-features">
+                    <span><i class="fas fa-check"></i> 30 Seats</span>
+                    <span><i class="fas fa-check"></i> Research Project</span>
+                    <span><i class="fas fa-check"></i> Paper Publication</span>
+                    <span><i class="fas fa-check"></i> Industry Collaboration</span>
+                </div>
+                <p class="eligibility"><strong>Eligibility:</strong> B.Sc. IT/BCA/B.Sc. CS with minimum 50%</p>
+            </div>
+        </div>
+
+        <div class="course-card">
+            <div class="course-icon">
+                <i class="fas fa-certificate"></i>
+            </div>
+            <div class="course-details">
+                <h3>Certificate Courses</h3>
+                <p class="duration"><i class="far fa-calendar-alt"></i> 3-6 Months</p>
+                <p class="description">Value-added certification courses in emerging technologies to enhance employability skills.</p>
+                <div class="course-features">
+                    <span><i class="fas fa-check"></i> Python Programming</span>
+                    <span><i class="fas fa-check"></i> Web Development</span>
+                    <span><i class="fas fa-check"></i> Data Science</span>
+                    <span><i class="fas fa-check"></i> Cybersecurity</span>
+                </div>
+                <p class="eligibility"><strong>Open to:</strong> All current students</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="course-table-container">
+        <h3>Course Structure at a Glance</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Program</th>
+                    <th>Duration</th>
+                    <th>Intake</th>
+                    <th>Eligibility</th>
+                    <th>Fees (Per Year)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><b>B.Sc. IT</b></td>
+                    <td>3 Years</td>
+                    <td>120</td>
+                    <td>HSC Science with Maths</td>
+                    <td>₹ 45,000</td>
+                </tr>
+                <tr>
+                    <td><b>BCA</b></td>
+                    <td>3 Years</td>
+                    <td>60</td>
+                    <td>HSC Any Stream</td>
+                    <td>₹ 40,000</td>
+                </tr>
+                <tr>
+                    <td><b>M.Sc. IT</b></td>
+                    <td>2 Years</td>
+                    <td>30</td>
+                    <td>Graduate in IT/CS</td>
+                    <td>₹ 55,000</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-row">
+            <!-- College Info -->
+            <div class="footer-col">
+                <h4><i class="fas fa-university"></i> SIES Nerul</h4>
+                <p>South Indian Education Society<br>College of Arts, Science & Commerce</p>
+                <p><i class="fas fa-map-marker-alt"></i> Plot No. 71/72, Sector V, Nerul,<br>Navi Mumbai - 400706</p>
+            </div>
+            
+            <!-- Quick Links -->
+            <div class="footer-col">
+                <h4><i class="fas fa-link"></i> Quick Links</h4>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="faculty.html"><i class="fas fa-chevron-right"></i> Faculty</a></li>
+                    <li><a href="courses.html"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                    <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                </ul>
+            </div>
+            
+            <!-- Contact Info -->
+            <div class="footer-col">
+                <h4><i class="fas fa-phone-alt"></i> Contact Us</h4>
+                <p><i class="fas fa-phone"></i> Office: 022-2770 1234</p>
+                <p><i class="fas fa-phone"></i> Dept: 022-2770 5678</p>
+                <p><i class="fas fa-envelope"></i> itdept@sies.edu.in</p>
+                <p><i class="fas fa-envelope"></i> principal@sies.edu.in</p>
+            </div>
+            
+            <!-- Social Links -->
+            <div class="footer-col">
+                <h4><i class="fas fa-share-alt"></i> Follow Us</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+                <p class="affiliation">Affiliated to<br>University of Mumbai</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <p>&copy; 2026 SIES College of Arts, Science & Commerce, Nerul. All Rights Reserved.</p>
+                <p class="developed-by">Developed by Department of Information Technology</p>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

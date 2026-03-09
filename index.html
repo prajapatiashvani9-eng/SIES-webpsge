@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>IT Department | Home</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+
+<body onload="welcome()">
+
+<header>
+    <div class="header-container">
+        <div class="logo-container">
+            <img src="img/images.jpeg" alt="siesLogo">
+            <h1>SIES(Nerul) College of Arts, <br>Science and Commerce (Autonomous)</h1>
+            <!-- <span>R I S E  W I T H  E D U C A T I O N </span> -->
+        </div>
+        
+        <button class="hamburger-menu" id="hamburgerBtn" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <nav id="mainNav">
+            <a href="index.html" class="active"><i class="fas fa-home"></i> Home</a>
+            <a href="about.html"><i class="fas fa-info-circle"></i> About</a>
+            <a href="faculty.html"><i class="fas fa-chalkboard-teacher"></i> Faculty</a>
+            <a href="courses.html"><i class="fas fa-book-open"></i> Courses</a>
+            <a href="contact.html"><i class="fas fa-envelope"></i> Contact</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h2>Welcome to SIES Nerul</h2>
+        <h3>Department of Information Technology</h3>
+        <p>Empowering students with cutting-edge knowledge in programming, networking, AI, and modern technologies since 2005.</p>
+        <div class="hero-buttons">
+            <button onclick="showTime()" class="primary-btn"><i class="fas fa-clock"></i> Show Current Date & Time</button>
+            <a href="about.html" class="secondary-btn"><i class="fas fa-arrow-right"></i> Know More</a>
+        </div>
+        <div id="time" class="time-display"></div>
+    </div>
+</section>
+
+<section class="features">
+    <div class="feature-card">
+        <i class="fas fa-trophy"></i>
+        <h3>NAAC A+ Grade</h3>
+        <p>Accredited with highest grade by NAAC</p>
+    </div>
+    <div class="feature-card">
+        <i class="fas fa-chart-line"></i>
+        <h3>95% Placement</h3>
+        <p>Top recruiters from IT sector visit campus</p>
+    </div>
+    <div class="feature-card">
+        <i class="fas fa-laptop-code logo-icon"></i>
+        <h3>Modern Labs</h3>
+        <p>State-of-the-art computer labs with latest technology</p>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-row">
+            <!-- College Info -->
+            <div class="footer-col">
+                <h4><i class="fas fa-university"></i> SIES Nerul</h4>
+                <p>South Indian Education Society<br>College of Arts, Science & Commerce</p>
+                <p><i class="fas fa-map-marker-alt"></i> Plot No. 71/72, Sector V, Nerul,<br>Navi Mumbai - 400706</p>
+            </div>
+            
+            <!-- Quick Links -->
+            <div class="footer-col">
+                <h4><i class="fas fa-link"></i> Quick Links</h4>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="faculty.html"><i class="fas fa-chevron-right"></i> Faculty</a></li>
+                    <li><a href="courses.html"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                    <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                </ul>
+            </div>
+            
+            <!-- Contact Info -->
+            <div class="footer-col">
+                <h4><i class="fas fa-phone-alt"></i> Contact Us</h4>
+                <p><i class="fas fa-phone"></i> Office: 022-2770 1234</p>
+                <p><i class="fas fa-phone"></i> Dept: 022-2770 5678</p>
+                <p><i class="fas fa-envelope"></i> itdept@sies.edu.in</p>
+                <p><i class="fas fa-envelope"></i> principal@sies.edu.in</p>
+            </div>
+            
+            <!-- Social Links -->
+            <div class="footer-col">
+                <h4><i class="fas fa-share-alt"></i> Follow Us</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+                <p class="affiliation">Affiliated to<br>University of Mumbai</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <p>&copy; 2026 SIES College of Arts, Science & Commerce, Nerul. All Rights Reserved.</p>
+                <p class="developed-by">Developed by Department of Information Technology</p>
+            </div>
+        </div>
+    </div>
+</footer>
+<script>
+function toggleMenu() {
+    var nav = document.getElementById("mainNav");
+    var hamburger = document.getElementById("hamburgerBtn").querySelector("i");
+    
+    if (nav.style.display === "flex") {
+        nav.style.display = "none";
+        hamburger.className = "fas fa-bars";
+    } else {
+        nav.style.display = "flex";
+        hamburger.className = "fas fa-times";
+    }
+}
+
+// Handle window resize
+window.addEventListener('resize', function() {
+    var nav = document.getElementById("mainNav");
+    var hamburger = document.getElementById("hamburgerBtn").querySelector("i");
+    
+    if (window.innerWidth > 768) {
+        nav.style.display = "flex";
+        hamburger.className = "fas fa-bars";
+    } else {
+        nav.style.display = "none";
+    }
+});
+
+// Set active page
+document.addEventListener('DOMContentLoaded', function() {
+    var currentPage = window.location.pathname.split('/').pop();
+    var navLinks = document.querySelectorAll('#mainNav a');
+    
+    navLinks.forEach(function(link) {
+        if (link.getAttribute('href') === currentPage) {
+            link.classList.add('active');
+        }
+    });
+});
+</script>
+</body>
+</html>

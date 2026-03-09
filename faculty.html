@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Faculty | IT Department</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="header-container">
+        <div class="logo-container">
+            <img src="img/images.jpeg" alt="siesLogo">
+            <h1>SIES(Nerul) College of Arts, <br>Science and Commerce (Autonomous)</h1>
+            <!-- <span>R I S E  W I T H  E D U C A T I O N </span> -->
+        </div>
+        
+        <button class="hamburger-menu" id="hamburgerBtn" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </button>
+        
+        <nav id="mainNav">
+            <a href="index.html"><i class="fas fa-home"></i> Home</a>
+            <a href="about.html"><i class="fas fa-info-circle"></i> About</a>
+            <a href="faculty.html" class="active"><i class="fas fa-chalkboard-teacher"></i> Faculty</a>
+            <a href="courses.html"><i class="fas fa-book-open"></i> Courses</a>
+            <a href="contact.html"><i class="fas fa-envelope"></i> Contact</a>
+        </nav>
+    </div>
+</header>
+
+<section class="page-banner">
+    <h2>Our Distinguished Faculty</h2>
+    <p>SIES Nerul - Department of IT</p>
+</section>
+
+<section class="content">
+    <div class="faculty-grid">
+        <div class="faculty-card">
+            <div class="faculty-image">
+                <i class="fas fa-user-tie"></i>
+            </div>
+            <h3>Dr. Meena Sharma</h3>
+            <p class="designation">Professor & Head</p>
+            <p class="specialization"><i class="fas fa-database"></i> Ph.D. (Computer Science) - Database Systems, Big Data Analytics</p>
+            <p class="experience"><i class="fas fa-clock"></i> Experience: 22+ Years</p>
+            <div class="faculty-social">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+
+        <div class="faculty-card">
+            <div class="faculty-image">
+                <i class="fas fa-user-graduate"></i>
+            </div>
+            <h3>Prof. Rajesh Patil</h3>
+            <p class="designation">Associate Professor</p>
+            <p class="specialization"><i class="fas fa-code"></i> M.E. (Computer Engg.) - Web Development, JavaScript, React</p>
+            <p class="experience"><i class="fas fa-clock"></i> Experience: 15+ Years</p>
+            <div class="faculty-social">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+
+        <div class="faculty-card">
+            <div class="faculty-image">
+                <i class="fas fa-user-nurse"></i>
+            </div>
+            <h3>Dr. Sana Khan</h3>
+            <p class="designation">Assistant Professor</p>
+            <p class="specialization"><i class="fas fa-network-wired"></i> Ph.D. (Networking) - Computer Networks, Cybersecurity</p>
+            <p class="experience"><i class="fas fa-clock"></i> Experience: 12+ Years</p>
+            <div class="faculty-social">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+
+        <div class="faculty-card">
+            <div class="faculty-image">
+                <i class="fas fa-user-astronaut"></i>
+            </div>
+            <h3>Dr. Amit Verma</h3>
+            <p class="designation">Associate Professor</p>
+            <p class="specialization"><i class="fas fa-robot"></i> Ph.D. (AI) - Artificial Intelligence, Machine Learning, Python</p>
+            <p class="experience"><i class="fas fa-clock"></i> Experience: 10+ Years</p>
+            <div class="faculty-social">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+
+        <div class="faculty-card">
+            <div class="faculty-image">
+                <i class="fas fa-user-tie"></i>
+            </div>
+            <h3>Prof. Priya Desai</h3>
+            <p class="designation">Assistant Professor</p>
+            <p class="specialization"><i class="fas fa-mobile-alt"></i> M.Sc. (IT) - Mobile App Development, Android, iOS</p>
+            <p class="experience"><i class="fas fa-clock"></i> Experience: 8+ Years</p>
+            <div class="faculty-social">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+
+        <div class="faculty-card">
+            <div class="faculty-image">
+                <i class="fas fa-user-graduate"></i>
+            </div>
+            <h3>Prof. Sunil Joshi</h3>
+            <p class="designation">Lecturer</p>
+            <p class="specialization"><i class="fas fa-cloud"></i> MCA - Cloud Computing, DevOps, AWS</p>
+            <p class="experience"><i class="fas fa-clock"></i> Experience: 6+ Years</p>
+            <div class="faculty-social">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <h3 class="table-title">Faculty Details</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Designation</th>
+                <th>Qualification</th>
+                <th>Specialization</th>
+                <th>Experience</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Dr. Meena Sharma</td>
+                <td>Professor & Head</td>
+                <td>Ph.D. Computer Science</td>
+                <td>Database Systems</td>
+                <td>22 Years</td>
+            </tr>
+            <tr>
+                <td>Prof. Rajesh Patil</td>
+                <td>Associate Professor</td>
+                <td>M.E. Computer Engg.</td>
+                <td>Web Development</td>
+                <td>15 Years</td>
+            </tr>
+            <tr>
+                <td>Dr. Sana Khan</td>
+                <td>Assistant Professor</td>
+                <td>Ph.D. Networking</td>
+                <td>Cybersecurity</td>
+                <td>12 Years</td>
+            </tr>
+            <tr>
+                <td>Dr. Amit Verma</td>
+                <td>Associate Professor</td>
+                <td>Ph.D. AI</td>
+                <td>Machine Learning</td>
+                <td>10 Years</td>
+            </tr>
+            <tr>
+                <td>Prof. Priya Desai</td>
+                <td>Assistant Professor</td>
+                <td>M.Sc. IT</td>
+                <td>Mobile Development</td>
+                <td>8 Years</td>
+            </tr>
+            <tr>
+                <td>Prof. Sunil Joshi</td>
+                <td>Lecturer</td>
+                <td>MCA</td>
+                <td>Cloud Computing</td>
+                <td>6 Years</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-row">
+            <!-- College Info -->
+            <div class="footer-col">
+                <h4><i class="fas fa-university"></i> SIES Nerul</h4>
+                <p>South Indian Education Society<br>College of Arts, Science & Commerce</p>
+                <p><i class="fas fa-map-marker-alt"></i> Plot No. 71/72, Sector V, Nerul,<br>Navi Mumbai - 400706</p>
+            </div>
+            
+            <!-- Quick Links -->
+            <div class="footer-col">
+                <h4><i class="fas fa-link"></i> Quick Links</h4>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="faculty.html"><i class="fas fa-chevron-right"></i> Faculty</a></li>
+                    <li><a href="courses.html"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                    <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                </ul>
+            </div>
+            
+            <!-- Contact Info -->
+            <div class="footer-col">
+                <h4><i class="fas fa-phone-alt"></i> Contact Us</h4>
+                <p><i class="fas fa-phone"></i> Office: 022-2770 1234</p>
+                <p><i class="fas fa-phone"></i> Dept: 022-2770 5678</p>
+                <p><i class="fas fa-envelope"></i> itdept@sies.edu.in</p>
+                <p><i class="fas fa-envelope"></i> principal@sies.edu.in</p>
+            </div>
+            
+            <!-- Social Links -->
+            <div class="footer-col">
+                <h4><i class="fas fa-share-alt"></i> Follow Us</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+                <p class="affiliation">Affiliated to<br>University of Mumbai</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <p>&copy; 2026 SIES College of Arts, Science & Commerce, Nerul. All Rights Reserved.</p>
+                <p class="developed-by">Developed by Department of Information Technology</p>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

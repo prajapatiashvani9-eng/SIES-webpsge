@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact | IT Department</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+
+<body>
+<header>
+    <div class="header-container">
+        <div class="logo-container">
+            <img src="img/images.jpeg" alt="siesLogo">
+            <h1>SIES(Nerul) College of Arts, <br>Science and Commerce (Autonomous)</h1>
+            <!-- <span>R I S E  W I T H  E D U C A T I O N </span> -->
+        </div>
+
+        <button class="hamburger-menu" id="hamburgerBtn" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <nav id="mainNav">
+            <a href="index.html"><i class="fas fa-home"></i> Home</a>
+            <a href="about.html"><i class="fas fa-info-circle"></i> About</a>
+            <a href="faculty.html"><i class="fas fa-chalkboard-teacher"></i> Faculty</a>
+            <a href="courses.html"><i class="fas fa-book-open"></i> Courses</a>
+            <a href="contact.html" class="active"><i class="fas fa-envelope"></i> Contact</a>
+        </nav>
+    </div>
+</header>
+
+<section class="page-banner">
+    <h2>Contact SIES Nerul</h2>
+    <p>We're here to help and answer your queries</p>
+</section>
+
+<section class="content contact-content">
+    <div class="contact-container">
+        <div class="contact-info">
+            <h3><i class="fas fa-map-marker-alt"></i> Our Campus</h3>
+            <div class="info-item">
+                <i class="fas fa-map-pin"></i>
+                <div>
+                    <h4>Main Address</h4>
+                    <p>SIES College of Arts, Science & Commerce<br>
+                    Plot No. 71/72, Sector V, Nerul,<br>
+                    Navi Mumbai - 400706</p>
+                </div>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-envelope"></i>
+                <div>
+                    <h4>Email IDs</h4>
+                    <p>itdept@sies.edu.in<br>
+                    admissions.it@sies.edu.in<br>
+                    principal@sies.edu.in</p>
+                </div>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-phone-alt"></i>
+                <div>
+                    <h4>Contact Numbers</h4>
+                    <p>Office: 022-2770 1234<br>
+                    Department: 022-2770 5678<br>
+                    Admission: 022-2770 9012</p>
+                </div>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-clock"></i>
+                <div>
+                    <h4>College Hours</h4>
+                    <p>Monday - Friday: 8:00 AM - 5:00 PM<br>
+                    Saturday: 8:00 AM - 1:00 PM<br>
+                    Sunday: Closed</p>
+                </div>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-train"></i>
+                <div>
+                    <h4>How to Reach</h4>
+                    <p>Nearest Station: Nerul Railway Station (Harbour Line)<br>
+                    Bus Stop: SIES College Stop<br>
+                    From Station: 10 min walk / Auto available</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <h3>Send us a Message</h3>
+            <form onsubmit="return validateForm()">
+                <div class="form-group">
+                    <label for="name"><i class="fas fa-user"></i> Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your full name">
+                </div>
+                <div class="form-group">
+                    <label for="email"><i class="fas fa-envelope"></i> Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email">
+                </div>
+                <div class="form-group">
+                    <label for="phone"><i class="fas fa-phone"></i> Phone Number (Optional)</label>
+                    <input type="tel" id="phone" placeholder="Enter your phone number">
+                </div>
+                <div class="form-group">
+                    <label for="subject"><i class="fas fa-tag"></i> Subject</label>
+                    <select id="subject" style="width: 100%; padding: 15px; border-radius: 15px; border: 2px solid #e0e0e0;">
+                        <option>Admission Inquiry</option>
+                        <option>Course Information</option>
+                        <option>Fee Structure</option>
+                        <option>Placement Query</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message"><i class="fas fa-comment"></i> Message</label>
+                    <textarea id="message" rows="5" placeholder="Write your message here..."></textarea>
+                </div>
+                <button type="submit" class="submit-btn"><i class="fas fa-paper-plane"></i> Send Message</button>
+            </form>
+            <div id="form-message" class="form-message"></div>
+        </div>
+    </div>
+
+    <div class="map-container">
+        <h3>Find Us on Map</h3>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771.123456789!2d73.123456!3d19.123456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDA3JzE1LjYiTiA3M8KwMDcnMjMuNCJF!5e0!3m2!1sen!2sin!4v1234567890" width="100%" height="400" style="border:0; border-radius: 20px;" allowfullscreen="" loading="lazy"></iframe>
+        <p style="text-align: center; margin-top: 20px;"><i class="fas fa-location-dot"></i> Sector V, Nerul, Navi Mumbai - 400706</p>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-row">
+            <!-- College Info -->
+            <div class="footer-col">
+                <h4><i class="fas fa-university"></i> SIES Nerul</h4>
+                <p>South Indian Education Society<br>College of Arts, Science & Commerce</p>
+                <p><i class="fas fa-map-marker-alt"></i> Plot No. 71/72, Sector V, Nerul,<br>Navi Mumbai - 400706</p>
+            </div>
+            
+            <!-- Quick Links -->
+            <div class="footer-col">
+                <h4><i class="fas fa-link"></i> Quick Links</h4>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="faculty.html"><i class="fas fa-chevron-right"></i> Faculty</a></li>
+                    <li><a href="courses.html"><i class="fas fa-chevron-right"></i> Courses</a></li>
+                    <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                </ul>
+            </div>
+            
+            <!-- Contact Info -->
+            <div class="footer-col">
+                <h4><i class="fas fa-phone-alt"></i> Contact Us</h4>
+                <p><i class="fas fa-phone"></i> Office: 022-2770 1234</p>
+                <p><i class="fas fa-phone"></i> Dept: 022-2770 5678</p>
+                <p><i class="fas fa-envelope"></i> itdept@sies.edu.in</p>
+                <p><i class="fas fa-envelope"></i> principal@sies.edu.in</p>
+            </div>
+            
+            <!-- Social Links -->
+            <div class="footer-col">
+                <h4><i class="fas fa-share-alt"></i> Follow Us</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+                <p class="affiliation">Affiliated to<br>University of Mumbai</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <p>&copy; 2026 SIES College of Arts, Science & Commerce, Nerul. All Rights Reserved.</p>
+                <p class="developed-by">Developed by Department of Information Technology</p>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
